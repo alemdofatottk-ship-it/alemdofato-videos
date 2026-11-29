@@ -23,6 +23,18 @@
    "anchor": [
     1
    ],
+   "hot": true,
+   "small": "Olha o que disse",
+   "big": "JAVIER MILEI",
+   "src": "IMG/milei.jpg",
+   "pos": "center 22%",
+   "label": "PRESIDENTE DA ARGENTINA"
+  },
+  {
+   "type": "photo",
+   "anchor": [
+    2
+   ],
    "small": "Milei, na CNN em espanhol:",
    "big": "NÃO QUERO CONVITE",
    "src": "IMG/casarosada.jpg",
@@ -31,7 +43,7 @@
   {
    "type": "card",
    "anchor": [
-    2
+    3
    ],
    "hot": true,
    "small": "Segundo Milei, ele foi",
@@ -40,14 +52,14 @@
     {
      "text": "Por Lula e por ministros",
      "anchor": [
-      2,
+      3,
       "Segundo"
      ]
     },
     {
      "text": "E chamou Lula de",
      "anchor": [
-      2,
+      3,
       "E voltou"
      ]
     },
@@ -55,7 +67,7 @@
      "text": "CORRUPTO E LADRÃO",
      "big": true,
      "anchor": [
-      2,
+      3,
       "corrupto"
      ]
     }
@@ -64,28 +76,29 @@
   {
    "type": "photo",
    "anchor": [
-    3
+    4
    ],
    "small": "A posse de Lula",
    "big": "5 DE JANEIRO",
-   "src": "IMG/planalto.jpg",
-   "label": "PALÁCIO DO PLANALTO · BRASÍLIA",
+   "src": "IMG/lula.jpg",
+   "label": "POSSE DE LULA · BRASÍLIA",
    "chips": [
     {
      "text": "SEM REPRESENTANTE ARGENTINO",
      "anchor": [
-      3,
+      4,
       "E a Argentina"
      ],
      "hot": true,
      "solid": true
     }
-   ]
+   ],
+   "pos": "center 25%"
   },
   {
    "type": "list",
    "anchor": [
-    4
+    5
    ],
    "small": "Como a crise chegou aqui",
    "big": "A LINHA DO TEMPO",
@@ -93,7 +106,7 @@
     {
      "text": "Julho: Milei ataca Lula",
      "anchor": [
-      4,
+      5,
       "A crise"
      ],
      "icon": "1"
@@ -101,7 +114,7 @@
     {
      "text": "Brasil chama o embaixador",
      "anchor": [
-      4,
+      5,
       "O Brasil chamou"
      ],
      "icon": "2"
@@ -109,7 +122,7 @@
     {
      "text": "Agosto: relação rebaixada",
      "anchor": [
-      4,
+      5,
       "em agosto"
      ],
      "icon": "3"
@@ -119,7 +132,7 @@
   {
    "type": "icon",
    "anchor": [
-    4,
+    5,
     "E até hoje"
    ],
    "icon": "building",
@@ -130,7 +143,7 @@
   {
    "type": "list",
    "anchor": [
-    5
+    6
    ],
    "small": "Mas calma:",
    "big": "SEM ROMPIMENTO",
@@ -138,21 +151,21 @@
     {
      "text": "Embaixadas abertas",
      "anchor": [
-      5,
+      6,
       "As embaixadas"
      ]
     },
     {
      "text": "Viagens: nenhuma medida",
      "anchor": [
-      5,
+      6,
       "nenhuma medida"
      ]
     },
     {
      "text": "Comércio: nenhuma medida",
      "anchor": [
-      5,
+      6,
       "comércio"
      ]
     }
@@ -161,7 +174,7 @@
   {
    "type": "poll",
    "anchor": [
-    6
+    7
    ],
    "question": "O Brasil deve convidar o Milei?",
    "options": [
@@ -173,7 +186,7 @@
   {
    "type": "follow",
    "anchor": [
-    7
+    8
    ]
   }
  ]

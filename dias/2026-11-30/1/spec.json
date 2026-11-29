@@ -13,12 +13,12 @@
    "type": "hook",
    "tag": "−7% EM 1 SEMANA",
    "lines": [
-    "O DÓLAR",
-    "DESABOU"
+    "O DÓLAR DESABOU.",
+    "E O SEU BOLSO?"
    ],
    "src": "IMG/dolar.jpg",
    "icon": "money",
-   "size": 170,
+   "size": 140,
    "hot": true
   },
   {
@@ -51,22 +51,26 @@
    ]
   },
   {
-   "type": "icon",
+   "type": "photo",
    "anchor": [
     3
    ],
-   "icon": "people",
    "small": "O motivo tem nome:",
-   "big": "TRABUCO"
+   "big": "TRABUCO",
+   "src": "IMG/trabuco.jpg",
+   "pos": "center 30%",
+   "label": "LUIZ CARLOS TRABUCO"
   },
   {
-   "type": "icon",
+   "type": "photo",
    "anchor": [
     4
    ],
-   "icon": "building",
-   "small": "Anunciado por Lula na quinta",
-   "big": "MINISTRO DA FAZENDA",
+   "small": "Lula anunciou na quinta, 26/11",
+   "big": "NOVO MINISTRO",
+   "src": "IMG/lula.jpg",
+   "pos": "center 25%",
+   "label": "MINISTÉRIO DA FAZENDA",
    "chips": [
     {
      "text": "CHEFE DO CONSELHO DO BRADESCO",
