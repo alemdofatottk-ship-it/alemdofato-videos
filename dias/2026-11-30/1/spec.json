@@ -1,0 +1,192 @@
+{
+ "accent": "#FFC93C",
+ "hot": "#FF4D4D",
+ "mood": "news",
+ "subs": {
+  "sete por cento": "7%",
+  "cinco reais e cinquenta": "R$ 5,50",
+  "passar de seis": "passar de R$ 6",
+  "seis por cento": "6%"
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "tag": "−7% EM 1 SEMANA",
+   "lines": [
+    "O DÓLAR",
+    "DESABOU"
+   ],
+   "src": "IMG/dolar.jpg",
+   "icon": "money",
+   "size": 170,
+   "hot": true
+  },
+  {
+   "type": "number",
+   "anchor": [
+    1
+   ],
+   "value": 7,
+   "prefix": "−",
+   "suffix": "%",
+   "small": "Em uma semana",
+   "big": "O DÓLAR CAIU",
+   "label": "de 20/11 a 27/11",
+   "hot": true
+  },
+  {
+   "type": "compare",
+   "anchor": [
+    2
+   ],
+   "small": "A cotação",
+   "big": "DESPENCOU",
+   "from_": "R$ 6",
+   "fromLabel": "começo da semana",
+   "to": "R$ 5,50",
+   "toLabel": "fechamento de sexta, 27/11",
+   "anchor2": [
+    2,
+    "fechou"
+   ]
+  },
+  {
+   "type": "icon",
+   "anchor": [
+    3
+   ],
+   "icon": "people",
+   "small": "O motivo tem nome:",
+   "big": "TRABUCO"
+  },
+  {
+   "type": "icon",
+   "anchor": [
+    4
+   ],
+   "icon": "building",
+   "small": "Anunciado por Lula na quinta",
+   "big": "MINISTRO DA FAZENDA",
+   "chips": [
+    {
+     "text": "CHEFE DO CONSELHO DO BRADESCO",
+     "anchor": [
+      4,
+      "o chefe"
+     ]
+    },
+    {
+     "text": "ASSUME EM JANEIRO",
+     "anchor": [
+      4,
+      "Ele assume"
+     ],
+     "solid": true
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "anchor": [
+    5
+   ],
+   "small": "O mercado gostou:",
+   "big": "BOLSA +6%",
+   "src": "IMG/bovespa.jpg",
+   "label": "EM UM DIA SÓ · 26/11",
+   "chips": [
+    {
+     "text": "JUROS FUTUROS EM QUEDA",
+     "anchor": [
+      5,
+      "e os juros"
+     ],
+     "solid": true
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "anchor": [
+    6
+   ],
+   "small": "Dólar mais baixo pode aliviar",
+   "big": "O SEU BOLSO",
+   "items": [
+    {
+     "text": "Celular",
+     "anchor": [
+      6,
+      "Dólar mais"
+     ],
+     "icon": "📱"
+    },
+    {
+     "text": "Viagem",
+     "anchor": [
+      6,
+      "aliviar"
+     ],
+     "icon": "✈"
+    },
+    {
+     "text": "Importados",
+     "anchor": [
+      6,
+      "preço"
+     ],
+     "icon": "📦"
+    }
+   ]
+  },
+  {
+   "type": "icon",
+   "anchor": [
+    7
+   ],
+   "icon": "calendar",
+   "hot": true,
+   "small": "Mas atenção: quarta, 2/12",
+   "big": "SAI O PIB",
+   "chips": [
+    {
+     "text": "PRÉVIA DO BC: QUEDA DE 0,9%",
+     "anchor": [
+      7,
+      "e a prévia"
+     ],
+     "hot": true,
+     "solid": true
+    }
+   ]
+  },
+  {
+   "type": "icon",
+   "anchor": [
+    8
+   ],
+   "icon": "shield",
+   "small": "Aviso",
+   "big": "NÃO É RECOMENDAÇÃO",
+   "size": 360
+  },
+  {
+   "type": "poll",
+   "anchor": [
+    9
+   ],
+   "question": "O dólar volta a subir?",
+   "options": [
+    "SIM",
+    "NÃO"
+   ],
+   "post": "O próximo caso vai ser postado aqui no perfil"
+  },
+  {
+   "type": "follow",
+   "anchor": [
+    10
+   ]
+  }
+ ]
+}

@@ -1,0 +1,180 @@
+{
+ "accent": "#FFC93C",
+ "hot": "#FF4D4D",
+ "mood": "news",
+ "subs": {
+  "cinco de janeiro": "5 de janeiro"
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "tag": "BRASIL × ARGENTINA",
+   "lines": [
+    "VAI VIAJAR PRA",
+    "ARGENTINA?"
+   ],
+   "src": "IMG/obelisco.jpg",
+   "icon": "plane",
+   "size": 150,
+   "hot": true
+  },
+  {
+   "type": "photo",
+   "anchor": [
+    1
+   ],
+   "small": "Milei, na CNN em espanhol:",
+   "big": "NÃO QUERO CONVITE",
+   "src": "IMG/casarosada.jpg",
+   "label": "CASA ROSADA · BUENOS AIRES"
+  },
+  {
+   "type": "card",
+   "anchor": [
+    2
+   ],
+   "hot": true,
+   "small": "Segundo Milei, ele foi",
+   "big": "INSULTADO",
+   "lines": [
+    {
+     "text": "Por Lula e por ministros",
+     "anchor": [
+      2,
+      "Segundo"
+     ]
+    },
+    {
+     "text": "E chamou Lula de",
+     "anchor": [
+      2,
+      "E voltou"
+     ]
+    },
+    {
+     "text": "CORRUPTO E LADRÃO",
+     "big": true,
+     "anchor": [
+      2,
+      "corrupto"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "anchor": [
+    3
+   ],
+   "small": "A posse de Lula",
+   "big": "5 DE JANEIRO",
+   "src": "IMG/planalto.jpg",
+   "label": "PALÁCIO DO PLANALTO · BRASÍLIA",
+   "chips": [
+    {
+     "text": "SEM REPRESENTANTE ARGENTINO",
+     "anchor": [
+      3,
+      "E a Argentina"
+     ],
+     "hot": true,
+     "solid": true
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "anchor": [
+    4
+   ],
+   "small": "Como a crise chegou aqui",
+   "big": "A LINHA DO TEMPO",
+   "items": [
+    {
+     "text": "Julho: Milei ataca Lula",
+     "anchor": [
+      4,
+      "A crise"
+     ],
+     "icon": "1"
+    },
+    {
+     "text": "Brasil chama o embaixador",
+     "anchor": [
+      4,
+      "O Brasil chamou"
+     ],
+     "icon": "2"
+    },
+    {
+     "text": "Agosto: relação rebaixada",
+     "anchor": [
+      4,
+      "em agosto"
+     ],
+     "icon": "3"
+    }
+   ]
+  },
+  {
+   "type": "icon",
+   "anchor": [
+    4,
+    "E até hoje"
+   ],
+   "icon": "building",
+   "hot": true,
+   "small": "Em Buenos Aires, até hoje",
+   "big": "SEM EMBAIXADOR"
+  },
+  {
+   "type": "list",
+   "anchor": [
+    5
+   ],
+   "small": "Mas calma:",
+   "big": "SEM ROMPIMENTO",
+   "items": [
+    {
+     "text": "Embaixadas abertas",
+     "anchor": [
+      5,
+      "As embaixadas"
+     ]
+    },
+    {
+     "text": "Viagens: nenhuma medida",
+     "anchor": [
+      5,
+      "nenhuma medida"
+     ]
+    },
+    {
+     "text": "Comércio: nenhuma medida",
+     "anchor": [
+      5,
+      "comércio"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "poll",
+   "anchor": [
+    6
+   ],
+   "question": "O Brasil deve convidar o Milei?",
+   "options": [
+    "SIM",
+    "NÃO"
+   ],
+   "post": "O próximo caso vai ser postado aqui no perfil"
+  },
+  {
+   "type": "follow",
+   "anchor": [
+    7
+   ]
+  }
+ ]
+}
