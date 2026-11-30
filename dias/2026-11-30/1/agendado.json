@@ -33,6 +33,20 @@
     "dueAt": "2026-11-30T15:00:00.000Z",
     "status": "scheduled"
    }
+  },
+  "tiktok": {
+   "post": {
+    "id": "6b0cc0877409e3e862c602d9",
+    "dueAt": "2026-11-30T15:00:00.000Z",
+    "status": "scheduled"
+   }
+  },
+  "instagram": {
+   "post": {
+    "id": "6b0cc0873e3c740122fd00c9",
+    "dueAt": "2026-11-30T15:00:00.000Z",
+    "status": "scheduled"
+   }
   }
  }
 }
