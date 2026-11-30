@@ -48,7 +48,10 @@ def schedule(meta, dry=False):
                                               "notifySubscribers": True, "type": "short"}}),
     }
     out = {}
+    only = [x for x in os.environ.get("SERVICES", "tiktok,instagram,youtube").split(",") if x]
     for svc, inp in posts.items():
+        if svc not in only:
+            continue
         if dry:
             out[svc] = inp
             continue
