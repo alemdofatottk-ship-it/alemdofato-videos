@@ -1,0 +1,95 @@
+{
+ "date": "04/12/2026",
+ "scenes": [
+  {
+   "type": "intro",
+   "title": "RELATÓRIO DO DIA",
+   "lines": [
+    "Além do Fato",
+    "04/12/2026"
+   ],
+   "narration": "Relatório do Além do Fato, sexta-feira, quatro de dezembro."
+  },
+  {
+   "type": "alert",
+   "title": "ALERTA",
+   "lines": [
+    "2º vídeo da Lux Católica nas contas",
+    "Dia 002 · Gênesis 2 · 12h",
+    "Vídeos antigos fora do Windsor"
+   ],
+   "narration": "Atenção! Pelo segundo dia, saiu nas contas um vídeo da Lux Católica, ao meio-dia. Os vídeos antigos do Além do Fato continuam fora da lista do Uíndsor."
+  },
+  {
+   "type": "numbers",
+   "title": "NÚMEROS",
+   "lines": [
+    "Instagram · hoje 2 curtidas · 0 compart. · +0",
+    "ontem 4 curtidas · +1 · total 121",
+    "TikTok · hoje 0 · ontem 23 curtidas · total 30",
+    "YouTube · sem dado (cota do Windsor)"
+   ],
+   "narration": "Números. Instagram: hoje duas curtidas, nenhum compartilhamento; ontem quatro curtidas e um seguidor novo; total de cento e vinte e um. TikTok: hoje zerado, ontem vinte e três curtidas, trinta seguidores. YouTube: sem dado."
+  },
+  {
+   "type": "video",
+   "title": "VÍDEO ANALISADO",
+   "lines": [
+    "Lux Católica · Dia 001",
+    "IG: pulo 58% · média 5,2 s",
+    "TikTok: 348 views · média 4,1 s",
+    "Meta: pulo < 45% · 30–50 s"
+   ],
+   "narration": "Nenhum vídeo novo do Além do Fato. O primeiro vídeo da Lux Católica teve cinquenta e oito por cento de pulo no Instagram, e média de cinco segundos. No TikTok, trezentas e quarenta e oito visualizações, e só quatro segundos de média."
+  },
+  {
+   "type": "recs",
+   "title": "RECOMENDAÇÕES",
+   "lines": [
+    "1. Descobrir quem posta nas contas",
+    "2. Gancho de ameaça ou pergunta",
+    "3. Gerar a voz no dia do roteiro"
+   ],
+   "narration": "Recomendações. Um: descobrir quem está postando nas contas. Dois: voltar com gancho de ameaça ou pergunta direta. Três: gerar a voz no mesmo dia do roteiro."
+  },
+  {
+   "type": "topics",
+   "title": "ASSUNTOS DO MOMENTO",
+   "lines": [
+    "Fort Hood: fuzilamento no sábado",
+    "Petróleo a US$ 95 e o diesel",
+    "MP das bets pode caducar",
+    "STF e penas do 8 de janeiro",
+    "Incêndio nuclear em Sarov"
+   ],
+   "narration": "Assuntos do momento: a execução por fuzilamento em Fórt Rúd; o petróleo perto de noventa e cinco dólares, e o diesel; a medida das bétis, que pode caducar; o Supremo e as penas do oito de janeiro; e o incêndio no centro nuclear russo de Sarov."
+  },
+  {
+   "type": "star",
+   "title": "★ OS MELHORES",
+   "lines": [
+    "Os EUA vão FUZILAR um militar?",
+    "O COMBUSTÍVEL vai SUBIR?"
+   ],
+   "narration": "Os dois melhores: os Estados Unidos vão fuzilar um militar? E: o combustível vai subir?"
+  },
+  {
+   "type": "agenda",
+   "title": "AGENDA DE SÁBADO",
+   "lines": [
+    "12h · Fort Hood (antes das 16h)",
+    "18h · Combustível",
+    "Esperando sua aprovação"
+   ],
+   "narration": "Agenda de sábado: meio-dia, Fórt Rúd, antes da execução. Seis da tarde, combustível. Nada foi agendado: os vídeos esperam a sua aprovação."
+  },
+  {
+   "type": "outro",
+   "title": "ATÉ AMANHÃ",
+   "lines": [
+    "Além do Fato"
+   ],
+   "narration": "Esse foi o relatório de hoje. Até amanhã."
+  }
+ ]
+}
